@@ -55,6 +55,8 @@ fishing-census/
 
 ## Installation
 
+Docker Container Image Name: nvcr.io/nvidia/l4t-ml:r36.2.0-py3
+
 Clone the repository:
 
 ```bash
