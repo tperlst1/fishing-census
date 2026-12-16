@@ -216,3 +216,8 @@ source modules, automated unit tests, and CI configuration.
 
 Full deployment requires model training,
 environment setup, and integration testing.
+
+## References
+
+Datasets and Associated Project:
+- Roboflow. (2023, September). Aquarium Combined Dataset. Roboflow Universe. Retrieved from https://universe.roboflow.com/brad-dwyer/aquarium-combined
