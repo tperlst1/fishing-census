@@ -183,8 +183,8 @@ on pushes and pull requests.
 
 - The initial dataset is not representative of
   commercial fishing-haul conditions.
-- The 95% threshold is a model confidence filter,
-  not a guarantee of 95% classification accuracy.
+- The 75% threshold is a model confidence filter,
+  not a guarantee of 75% classification accuracy.
 - Uncertain detections require manual review.
 - Target/non-target assignments must be configured
   for the intended fishery.
