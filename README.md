@@ -225,7 +225,7 @@ environment setup, and integration testing.
 
 ## References
 
-Video Demo Test Image (Synthetic):
+Video Demo Fishing Haul Picture (Synthetic):
 
 - DeepAI. (2025). AI image generator. DeepAI. https://deepai.org/machine-learning-model/text2img
 
