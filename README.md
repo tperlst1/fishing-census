@@ -201,6 +201,10 @@ variables and excluded from version control.
 Model weights and downloaded datasets should be
 managed separately from the source repository.
 
+## Video Demo
+
+Here is a brief video demonstration of the application; please note that this is a developing prototype.
+
 ## Licensing
 
 Review the LICENSE file and the individual
