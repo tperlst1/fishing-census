@@ -225,6 +225,8 @@ environment setup, and integration testing.
 
 ## References
 
+ChatGPT assisted with code development, troubleshooting, and integration.
+
 Video Demo Fishing Haul Picture (Synthetic):
 
 - DeepAI. (2025). AI image generator. DeepAI. https://deepai.org/machine-learning-model/text2img
