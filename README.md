@@ -205,6 +205,8 @@ managed separately from the source repository.
 
 Here is a brief video demonstration of the application; please note that this is a developing prototype.
 
+https://github.com/user-attachments/assets/ac5d0d56-b423-4a1e-9b36-838a910b4465
+
 ## Licensing
 
 Review the LICENSE file and the individual
