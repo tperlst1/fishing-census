@@ -14,7 +14,7 @@ automated audio reports.
 - Bounding-box image annotation
 - Species-level identification
 - Target/non-target classification
-- Uncertain classification below 95% confidence
+- Uncertain classification below 75% confidence
 - Individual species quotas
 - Overall target quota monitoring
 - Non-target warning thresholds
