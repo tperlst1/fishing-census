@@ -226,7 +226,8 @@ environment setup, and integration testing.
 ## References
 
 Video Demo Test Image (Synthetic):
-DeepAI. (2025). AI image generator. DeepAI. https://deepai.org/machine-learning-model/text2img
+
+- DeepAI. (2025). AI image generator. DeepAI. https://deepai.org/machine-learning-model/text2img
 
 Dataset and Associated Project:
 - Roboflow. (2023, September). Aquarium Combined Dataset. Roboflow Universe. Retrieved from https://universe.roboflow.com/brad-dwyer/aquarium-combined
