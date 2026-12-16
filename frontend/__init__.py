@@ -1,0 +1,2 @@
+
+"""Fishing Census frontend package."""

@@ -1,0 +1,2 @@
+
+"""Fishing Census automated tests."""

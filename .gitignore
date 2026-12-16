@@ -1,0 +1,45 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Model weights
+models/*.pt
+models/*.onnx
+
+# Datasets
+datasets/*
+!datasets/.gitkeep
+
+# Training artifacts
+runs/
+wandb/
+
+# Generated output
+outputs/*
+!outputs/.gitkeep
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store
+
+# IDE settings
+.vscode/
+.idea/
+
+node_modules/
+
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/

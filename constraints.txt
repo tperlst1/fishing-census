@@ -1,0 +1,17 @@
+
+# NVIDIA Jetson compatibility constraints
+
+# Numerical computing
+numpy==1.26.4
+
+# NVIDIA-provided deep learning stack
+torch==2.1.0
+
+# Protobuf: compatible with Streamlit 1.65.0
+protobuf==5.29.5
+
+# OpenCV: keep the selected 4.x version
+opencv-python==4.8.1.78
+
+# Hugging Face
+transformers==4.44.2

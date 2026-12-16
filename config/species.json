@@ -1,0 +1,38 @@
+
+{
+  "fish": {
+    "group": "target",
+    "display_name": "Fish",
+    "color": [0, 200, 0]
+  },
+  "shark": {
+    "group": "non-target",
+    "display_name": "Shark",
+    "color": [0, 0, 255]
+  },
+  "starfish": {
+    "group": "non-target",
+    "display_name": "Starfish",
+    "color": [255, 165, 0]
+  },
+  "jellyfish": {
+    "group": "non-target",
+    "display_name": "Jellyfish",
+    "color": [255, 0, 255]
+  },
+  "penguin": {
+    "group": "non-target",
+    "display_name": "Penguin",
+    "color": [0, 165, 255]
+  },
+  "stingray": {
+    "group": "non-target",
+    "display_name": "Stingray",
+    "color": [255, 255, 0]
+  },
+  "puffin": {
+    "group": "non-target",
+    "display_name": "Puffin",
+    "color": [255, 0, 0]
+  }
+}

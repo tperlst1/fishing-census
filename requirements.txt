@@ -1,0 +1,27 @@
+
+# YOLO object detection
+ultralytics==8.4.239
+
+# Computer vision and numerical computing
+opencv-python==4.8.1.78
+numpy==1.26.4
+
+# Dataset management
+roboflow>=1.1.0,<2
+
+# Frontend
+streamlit==1.65.0
+
+# OpenAI narration
+openai==1.109.1
+
+# Text-to-speech
+kokoro==0.9.4
+soundfile>=0.12.1,<1
+
+# Utilities
+python-dotenv>=1.0.0,<2
+pytest>=8.0.0,<10
+
+# Streamlit compatibility
+protobuf==5.29.5
